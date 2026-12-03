@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS PLAY</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080a10;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 7%;
+            border-bottom: 1px solid #252b39;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .logo span {
+            color: #d9ff3f;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 500px;
+            padding: 120px 8%;
+            background: linear-gradient(90deg, #080a10, #080a10bb),
+            url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #d9ff3f;
+        }
+
+        .hero p {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: #d9ff3f;
+            color: #080a10;
+            border: none;
+            padding: 15px 30px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .games {
+            padding: 50px 8%;
+        }
+
+        .games h2 {
+            margin-bottom: 25px;
+        }
+
+        .game-card {
+            background: #151a25;
+            padding: 25px;
+            border: 1px solid #30384a;
+            max-width: 350px;
+        }
+
+        .game-card h3 {
+            margin: 15px 0;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXUS <span>PLAY</span></div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>WELCOME TO THE NEXT LEVEL</p>
+
+    <h1>CRYSIS <span>2</span></h1>
+
+    <p>ENTER THE FIGHT. SUIT UP. SAVE HUMANITY.</p>
+
+    <button onclick="alert('Game streaming is coming soon!')">
+        PLAY NOW
+    </button>
+</section>
+
+<section class="games" id="games">
+    <h2>FEATURED GAME</h2>
+
+    <div class="game-card">
+        <h3>CRYSIS 2</h3>
+        <p>Action | FPS | Sci-Fi</p>
+        <br>
+        <button onclick="alert('Streaming system coming soon!')">
+            PLAY GAME
+        </button>
+    </div>
+</section>
+
+<footer>
+    NEXUS PLAY © 2026
+</footer>
+
+</body>
+</html>
